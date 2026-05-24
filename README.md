@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Maanvender 👋
 
-<!--
-**maanvender-bedi/maanvender-bedi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Management Studies student at JAIN University
+specializing in Data Analytics and Python.
 
-Here are some ideas to get you started:
+## What I work with
+Python | Pandas | NumPy | Matplotlib | Seaborn | Plotly | Dash | Tableau
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+Exploratory Data Analysis | Research Visualization |
+Interactive Dashboard Development
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/maanvender-singh-bedi)
